@@ -12,7 +12,7 @@ Get a glimpse of Ski-cast App.
 
 <p align="center">
   <img src="src/assets/slide-1.png" width="30%" />
-  <img src="assets/screenshots/slide-2.png" width="30%" />
+  <img src="src/assets/slide-2.png" width="30%" />
   <img src="assets/screenshots/slide-3.png" width="30%" />
 </p>
 
