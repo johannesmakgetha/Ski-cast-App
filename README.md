@@ -24,6 +24,16 @@ For more information about Ski-cast, including its features, development status,
 
 ---
 
+## Features
+
+-   View current weather information.
+-   View a 3-hour forecast.
+-   View a daily forecast.
+-   Search for weather by city.
+-   Save and reuse a default location.
+
+
+
 
 ## Run the app
 
