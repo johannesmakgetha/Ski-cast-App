@@ -45,6 +45,11 @@ For more information about Ski-cast, including its features, development status,
 Install the project's dependencies in your Python environment, then run
 the Flet app from the project directory:
 
+> ### App Documentation
+> For more information about Ski-cast, including its features, development status, limitations and testing instructions, please read:
+>
+> [Ski-cast – App Overview & Testing Guide](Ski-cast_README.md)
+
 
 
 ## Run the app
