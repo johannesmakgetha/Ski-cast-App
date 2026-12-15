@@ -40,6 +40,12 @@ For more information about Ski-cast, including its features, development status,
 -   **OpenWeatherMap API** --- weather data provider.
 -   **Render** --- backend hosting.
 
+## Running the App
+
+Install the project's dependencies in your Python environment, then run
+the Flet app from the project directory:
+
+
 
 ## Run the app
 
