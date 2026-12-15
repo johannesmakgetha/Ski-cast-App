@@ -16,7 +16,13 @@ Get a glimpse of Ski-cast App.
   <img src="assets/screenshots/slide-3.png" width="30%" />
 </p>
 
+### App Documentation
 
+For more information about Ski-cast, including its features, development status, limitations and testing instructions, please read:
+
+[Ski-cast – App Overview & Testing Guide](Ski-cast_README.md)
+
+---
 
 
 ## Run the app
