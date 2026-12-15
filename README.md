@@ -1,4 +1,11 @@
-# MobileWeatherApp app
+# Ski-cast app
+
+A weather application built with **Python** and **Flet**, with a
+**FastAPI** backend that retrieves weather information from the
+**OpenWeatherMap API**.
+
+> **App link:** [Download Ski-cast](https://drive.google.com/file/d/1LoxduhmG6SzOjWYqSp5FwlrgOkRivWGb/view?usp=sharing)
+
 
 ## Run the app
 
