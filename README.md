@@ -32,7 +32,13 @@ For more information about Ski-cast, including its features, development status,
 -   Search for weather by city.
 -   Save and reuse a default location.
 
+## Technology Stack
 
+-   **Python** --- application development.
+-   **Flet** --- user interface and Android app build.
+-   **FastAPI** --- backend API.
+-   **OpenWeatherMap API** --- weather data provider.
+-   **Render** --- backend hosting.
 
 
 ## Run the app
