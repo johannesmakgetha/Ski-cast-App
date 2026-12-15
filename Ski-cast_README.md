@@ -1,5 +1,4 @@
 # README Before Testing
-
 ## Ski-cast App - Testing Instructions
 Before testing the app, please read these instructions.
 
