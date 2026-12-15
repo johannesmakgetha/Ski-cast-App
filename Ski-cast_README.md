@@ -1,8 +1,9 @@
 # README Before Testing
 
-## Weather App --- Testing Instructions
-
+## Ski-cast App - Testing Instructions
 Before testing the app, please read these instructions.
+
+
 
 ## 1. How to Run the App for Testing
 
